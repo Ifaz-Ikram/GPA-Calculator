@@ -1,0 +1,87 @@
+{
+  "intake": "2023",
+  "semesters": [
+    {
+      "id": "semester-1",
+      "name": "Intake 2023 - Semester 1",
+      "modules": [
+        { "code": "CE1023", "title": "Fluid Mechanics", "gpaCredits": 2, "nonGpaCredits": 0 },
+        { "code": "CS1033", "title": "Programming Fundamentals", "gpaCredits": 3, "nonGpaCredits": 0 },
+        { "code": "EE1040", "title": "Electrical Fundamentals", "gpaCredits": 2, "nonGpaCredits": 0 },
+        { "code": "MA1014", "title": "Mathematics", "gpaCredits": 3, "nonGpaCredits": 0 },
+        { "code": "ME1033", "title": "Mechanics", "gpaCredits": 2, "nonGpaCredits": 0 },
+        { "code": "MT1023", "title": "Properties of Materials", "gpaCredits": 2, "nonGpaCredits": 0 }
+      ]
+    },
+    {
+      "id": "semester-2",
+      "name": "Intake 2023 - Semester 2",
+      "modules": [
+        { "code": "CS1040", "title": "Program Construction", "gpaCredits": 3, "nonGpaCredits": 0 },
+        { "code": "CS1050", "title": "Computer Organization and Digital Design", "gpaCredits": 3, "nonGpaCredits": 0 },
+        { "code": "CS2023", "title": "Data Structures and Algorithms", "gpaCredits": 3, "nonGpaCredits": 0 },
+        { "code": "EE2094", "title": "Theory of Electricity", "gpaCredits": 3, "nonGpaCredits": 0 },
+        { "code": "EL1030", "title": "Language Skills Enhancement", "gpaCredits": 2, "nonGpaCredits": 0 },
+        { "code": "MA1024", "title": "Methods of Mathematics", "gpaCredits": 3, "nonGpaCredits": 0 }
+      ]
+    },
+    {
+      "id": "semester-3",
+      "name": "Intake 2023 - Semester 3",
+      "modules": [
+        { "code": "CS2033", "title": "Data Communication and Networking", "gpaCredits": 3, "nonGpaCredits": 0 },
+        { "code": "CS2043", "title": "Operating Systems", "gpaCredits": 3, "nonGpaCredits": 0 },
+        { "code": "CS2053", "title": "Computer Architecture", "gpaCredits": 3, "nonGpaCredits": 0 },
+        { "code": "CS2953", "title": "Communication Skills", "gpaCredits": 3, "nonGpaCredits": 0 },
+        { "code": "CS3043", "title": "Database Systems", "gpaCredits": 3, "nonGpaCredits": 0 },
+        { "code": "CS3613", "title": "Introduction to Artificial Intelligence", "gpaCredits": 3, "nonGpaCredits": 0 },
+        { "code": "MA2014", "title": "Differential Equations", "gpaCredits": 2, "nonGpaCredits": 0 },
+        { "code": "MA3014", "title": "Applied Statistics", "gpaCredits": 2, "nonGpaCredits": 0 },
+        { "code": "ME1823", "title": "Fundamentals of Engineering Thermodynamics and Applications", "gpaCredits": 3, "nonGpaCredits": 0 }
+      ]
+    },
+    {
+      "id": "semester-4",
+      "name": "Intake 2023 - Semester 4",
+      "modules": [
+        { "code": "CS3023", "title": "Software Engineering", "gpaCredits": 3, "nonGpaCredits": 0 },
+        { "code": "CS3063", "title": "Theory of Computing", "gpaCredits": 2, "nonGpaCredits": 0 },
+        { "code": "CS3111", "title": "Introduction to Machine Learning", "gpaCredits": 3, "nonGpaCredits": 0 },
+        { "code": "CS3121", "title": "Introduction to Data Science", "gpaCredits": 3, "nonGpaCredits": 0 },
+        { "code": "CS3243", "title": "IoT Devices and Applications", "gpaCredits": 3, "nonGpaCredits": 0 },
+        { "code": "CS3513", "title": "Programming Languages", "gpaCredits": 3, "nonGpaCredits": 0 },
+        { "code": "HM2660", "title": "Digital Photography", "gpaCredits": 2, "nonGpaCredits": 0 },
+        { "code": "MA2034", "title": "Linear Algebra", "gpaCredits": 2, "nonGpaCredits": 0 },
+        { "code": "MA2054", "title": "Graph Theory", "gpaCredits": 2, "nonGpaCredits": 0 }
+      ]
+    },
+    {
+      "id": "semester-5",
+      "name": "Intake 2023 - Semester 5",
+      "modules": [
+        { "code": "EL3510", "title": "Professional Communication for Engineering Contexts", "gpaCredits": 3, "nonGpaCredits": 0 },
+        { "code": "CS3501", "title": "Data Science and Engineering Project", "gpaCredits": 3, "nonGpaCredits": 0 },
+        { "code": "CS3621", "title": "Data Mining", "gpaCredits": 3, "nonGpaCredits": 0 },
+        { "code": "CS3631", "title": "Deep Neural Networks", "gpaCredits": 3, "nonGpaCredits": 0 },
+        { "code": "MA2024", "title": "Calculus", "gpaCredits": 2, "nonGpaCredits": 0 },
+        { "code": "MA3024", "title": "Numerical Methods", "gpaCredits": 2, "nonGpaCredits": 0 },
+        { "code": "MA3030", "title": "Operational Research", "gpaCredits": 2, "nonGpaCredits": 0 },
+        { "code": "MN3043", "title": "Business Economics and Financial Accounting", "gpaCredits": 0, "nonGpaCredits": 3 }
+      ]
+    },
+    {
+      "id": "semester-6",
+      "name": "Intake 2023 - Semester 6",
+      "modules": [
+        { "code": "CS3880", "title": "Engineer and Society", "gpaCredits": 3, "nonGpaCredits": 0 }
+      ]
+    },
+    {
+      "id": "industrial-training",
+      "name": "Intake 2023 - Industrial Training",
+      "modules": [
+        { "code": "CS3993", "title": "Industrial Training", "gpaCredits": 0, "nonGpaCredits": 6 }
+      ]
+    }
+  ]
+}

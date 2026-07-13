@@ -1,0 +1,81 @@
+{
+  "registrationNumber": "",
+  "studentName": "",
+  "semesters": [
+    {
+      "name": "Intake 2023 - Semester 1",
+      "modules": [
+        { "code": "CE1023", "title": "Fluid Mechanics", "grade": "Pending" },
+        { "code": "CS1033", "title": "Programming Fundamentals", "grade": "Pending" },
+        { "code": "EE1040", "title": "Electrical Fundamentals", "grade": "Pending" },
+        { "code": "MA1014", "title": "Mathematics", "grade": "Pending" },
+        { "code": "ME1033", "title": "Mechanics", "grade": "Pending" },
+        { "code": "MT1023", "title": "Properties of Materials", "grade": "Pending" }
+      ]
+    },
+    {
+      "name": "Intake 2023 - Semester 2",
+      "modules": [
+        { "code": "CS1040", "title": "Program Construction", "grade": "Pending" },
+        { "code": "CS1050", "title": "Computer Organization and Digital Design", "grade": "Pending" },
+        { "code": "CS2023", "title": "Data Structures and Algorithms", "grade": "Pending" },
+        { "code": "EE2094", "title": "Theory of Electricity", "grade": "Pending" },
+        { "code": "EL1030", "title": "Language Skills Enhancement", "grade": "Pending" },
+        { "code": "MA1024", "title": "Methods of Mathematics", "grade": "Pending" }
+      ]
+    },
+    {
+      "name": "Intake 2023 - Semester 3",
+      "modules": [
+        { "code": "CS2033", "title": "Data Communication and Networking", "grade": "Pending" },
+        { "code": "CS2043", "title": "Operating Systems", "grade": "Pending" },
+        { "code": "CS2053", "title": "Computer Architecture", "grade": "Pending" },
+        { "code": "CS2953", "title": "Communication Skills", "grade": "Pending" },
+        { "code": "CS3043", "title": "Database Systems", "grade": "Pending" },
+        { "code": "CS3613", "title": "Introduction to Artificial Intelligence", "grade": "Pending" },
+        { "code": "MA2014", "title": "Differential Equations", "grade": "Pending" },
+        { "code": "MA3014", "title": "Applied Statistics", "grade": "Pending" },
+        { "code": "ME1823", "title": "Fundamentals of Engineering Thermodynamics and Applications", "grade": "Pending" }
+      ]
+    },
+    {
+      "name": "Intake 2023 - Semester 4",
+      "modules": [
+        { "code": "CS3023", "title": "Software Engineering", "grade": "Pending" },
+        { "code": "CS3063", "title": "Theory of Computing", "grade": "Pending" },
+        { "code": "CS3111", "title": "Introduction to Machine Learning", "grade": "Pending" },
+        { "code": "CS3121", "title": "Introduction to Data Science", "grade": "Pending" },
+        { "code": "CS3243", "title": "IoT Devices and Applications", "grade": "Pending" },
+        { "code": "CS3513", "title": "Programming Languages", "grade": "Pending" },
+        { "code": "HM2660", "title": "Digital Photography", "grade": "Pending" },
+        { "code": "MA2034", "title": "Linear Algebra", "grade": "Pending" },
+        { "code": "MA2054", "title": "Graph Theory", "grade": "Pending" }
+      ]
+    },
+    {
+      "name": "Intake 2023 - Semester 5",
+      "modules": [
+        { "code": "EL3510", "title": "Professional Communication for Engineering Contexts", "grade": "Pending" },
+        { "code": "CS3501", "title": "Data Science and Engineering Project", "grade": "Pending" },
+        { "code": "CS3621", "title": "Data Mining", "grade": "Pending" },
+        { "code": "CS3631", "title": "Deep Neural Networks", "grade": "Pending" },
+        { "code": "MA2024", "title": "Calculus", "grade": "Pending" },
+        { "code": "MA3024", "title": "Numerical Methods", "grade": "Pending" },
+        { "code": "MA3030", "title": "Operational Research", "grade": "Pending" },
+        { "code": "MN3043", "title": "Business Economics and Financial Accounting", "grade": "Pending" }
+      ]
+    },
+    {
+      "name": "Intake 2023 - Semester 6",
+      "modules": [
+        { "code": "CS3880", "title": "Engineer and Society", "grade": "Pending" }
+      ]
+    },
+    {
+      "name": "Intake 2023 - Industrial Training",
+      "modules": [
+        { "code": "CS3993", "title": "Industrial Training", "grade": "Pending" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+data.local/*
+!data.local/.gitkeep
+!data.local/student.local.example.json
+*.local.json
+.DS_Store
