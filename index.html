@@ -1,55 +1,58 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>CGPA Calculator</title>
-    <link rel="stylesheet" href="css/styles.css">
-  </head>
-  <body>
-    <main class="app">
-      <header class="topbar">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CGPA Calculator</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">Intake 2023</p>
+        <h1>CGPA Calculator</h1>
+      </div>
+      <section class="summary" aria-label="CGPA summary">
         <div>
-          <p class="eyebrow">Intake 2023</p>
-          <h1>CGPA Calculator</h1>
+          <span>CGPA</span>
+          <strong id="cgpa">-</strong>
         </div>
-        <section class="summary" aria-label="CGPA summary">
-          <div>
-            <span>CGPA</span>
-            <strong id="cgpa">-</strong>
-          </div>
-          <div>
-            <span>GPA Credits</span>
-            <strong id="totalCredits">0</strong>
-          </div>
-        </section>
-      </header>
-
-      <section class="student-panel" aria-label="Student details">
-        <label>
-          Registration Number
-          <input id="registrationNumber" type="text" value="">
-        </label>
-        <label>
-          Name
-          <input id="studentName" type="text" value="">
-        </label>
+        <div>
+          <span>GPA Credits</span>
+          <strong id="totalCredits">0</strong>
+        </div>
       </section>
+    </header>
 
-      <section class="toolbar" aria-label="Calculator actions">
-        <button id="saveButton" type="button">Save Grades</button>
-        <button id="resetButton" type="button">Reset Saved Grades</button>
-        <span id="saveStatus" role="status"></span>
-      </section>
+    <section class="student-panel" aria-label="Student details">
+      <label>
+        Registration Number
+        <input id="registrationNumber" type="text" value="">
+      </label>
+      <label>
+        Name
+        <input id="studentName" type="text" value="">
+      </label>
+    </section>
 
-      <section id="semesters" class="semesters" aria-label="Semester grade tables"></section>
+    <section class="toolbar" aria-label="Calculator actions">
+      <button id="saveButton" type="button">Save Grades</button>
+      <button id="resetButton" type="button">Reset Saved Grades</button>
+      <span id="saveStatus" role="status"></span>
+    </section>
 
-      <section class="rules" aria-label="Grade point system">
-        <h2>Grade Point System</h2>
-        <div id="gradeRules" class="grade-grid"></div>
-      </section>
-    </main>
+    <section id="semesters" class="semesters" aria-label="Semester grade tables"></section>
 
-    <script src="js/app.js"></script>
-  </body>
+    <section class="rules" aria-label="Grade point system">
+      <h2>Grade Point System</h2>
+      <div id="gradeRules" class="grade-grid"></div>
+    </section>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+
 </html>
