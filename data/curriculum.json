@@ -66,7 +66,7 @@
         { "code": "MA2024", "title": "Calculus", "gpaCredits": 2, "nonGpaCredits": 0 },
         { "code": "MA3024", "title": "Numerical Methods", "gpaCredits": 2, "nonGpaCredits": 0 },
         { "code": "MA3030", "title": "Operational Research", "gpaCredits": 2, "nonGpaCredits": 0 },
-        { "code": "MN3043", "title": "Business Economics and Financial Accounting", "gpaCredits": 0, "nonGpaCredits": 3 }
+        { "code": "MN3043", "title": "Business Economics and Financial Accounting", "gpaCredits": 3, "nonGpaCredits": 0 }
       ]
     },
     {

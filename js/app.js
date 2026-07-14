@@ -20,7 +20,6 @@ const gradePoints = {
 const excludedGrades = new Set(["Pending", "N", "W", ""]);
 const gradeOptions = ["Pending", "A+", "A", "A-", "B+", "B", "B-", "C+", "C", "C-", "D", "F", "I-we", "I-ca", "N", "W"];
 const storageKey = "cgpa-calculator-state-v1";
-
 let semesters = [];
 
 function round2(value) {
