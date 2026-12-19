@@ -20,6 +20,9 @@ const gradePoints = {
 const excludedGrades = new Set(["Pending", "N", "W", ""]);
 const gradeOptions = ["Pending", "A+", "A", "A-", "B+", "B", "B-", "C+", "C", "C-", "D", "F", "I-we", "I-ca", "N", "W"];
 const storageKey = "cgpa-calculator-state-v1";
+const plannerStorageKey = "cgpa-calculator-planner-v1";
+const plannerDefaults = { target: 3.7, degreeCredits: 150 };
+const maxGradePoint = 4.0;
 let semesters = [];
 
 function round2(value) {
@@ -144,8 +147,105 @@ function calculateCgpa() {
 
   return {
     cgpa: credits > 0 ? round2(weightedPoints / credits) : null,
-    credits
+    credits,
+    weightedPoints
   };
+}
+
+function calculatePlan(target, degreeCredits) {
+  const { credits, weightedPoints } = calculateCgpa();
+  const nonGpaCredits = semesters
+    .flatMap((semester) => semester.modules)
+    .reduce((sum, module) => sum + module.nonGpaCredits, 0);
+  const gpaCredits = degreeCredits - nonGpaCredits;
+  const remaining = gpaCredits - credits;
+  if (remaining <= 0) return { nonGpaCredits, gpaCredits, remaining };
+
+  const highest = (weightedPoints + remaining * maxGradePoint) / gpaCredits;
+  const sparePoints = (highest - target) * gpaCredits;
+  const creditsAllowedAt = (grade) => {
+    const allowed = sparePoints / (maxGradePoint - gradePoints[grade]);
+    return Math.max(0, Math.min(remaining, Math.floor(allowed + 1e-9)));
+  };
+
+  return {
+    nonGpaCredits,
+    gpaCredits,
+    remaining,
+    highest,
+    needed: (target * gpaCredits - weightedPoints) / remaining,
+    possible: sparePoints >= -1e-9,
+    allowance: ["A-", "B+", "B"].map((grade) => [grade, creditsAllowedAt(grade)])
+  };
+}
+
+function renderPlanner() {
+  const output = document.querySelector("#plannerResult");
+  const target = document.querySelector("#targetGpa").valueAsNumber;
+  const degreeCredits = document.querySelector("#degreeCredits").valueAsNumber;
+
+  if (!(target >= 0 && target <= maxGradePoint) || !(degreeCredits > 0)) {
+    output.innerHTML = `<p class="pending-text">Enter a target from 0 to 4 and your total degree credits.</p>`;
+    return;
+  }
+
+  const plan = calculatePlan(target, degreeCredits);
+  if (plan.remaining <= 0) {
+    output.innerHTML = `<p>No GPA credits remain: your graded modules already cover the ${plan.gpaCredits} GPA credits in this total.</p>`;
+    return;
+  }
+
+  // Round the needed average up so that the figure shown is always enough.
+  const neededText = formatNumber(Math.max(0, Math.ceil(plan.needed * 100 - 1e-9) / 100));
+  const targetText = formatNumber(target);
+  let verdict;
+  if (!plan.possible) {
+    verdict = `<p class="pending-text">${targetText} is out of reach with this credit total, even with an A in everything left.</p>`;
+  } else if (plan.needed <= 0) {
+    verdict = `<p class="included">You will finish at ${targetText} or above whatever you get in the remaining credits.</p>`;
+  } else {
+    const allowance = plan.allowance.map(([grade, credits]) => `<li><strong>${grade}</strong> in up to ${credits} credits</li>`).join("");
+    verdict = `
+      <p class="included">${targetText} is possible.</p>
+      <p>With an A in everything else, you can afford one of these:</p>
+      <ul>${allowance}</ul>
+    `;
+  }
+
+  output.innerHTML = `
+    <div class="planner-stats">
+      <div><span>Average needed</span><strong>${plan.possible ? neededText : "-"}</strong></div>
+      <div><span>GPA credits left</span><strong>${plan.remaining.toFixed(1)}</strong></div>
+      <div><span>Highest possible CGPA</span><strong>${formatNumber(plan.highest)}</strong></div>
+    </div>
+    ${verdict}
+    <p class="planner-note">Total includes ${plan.nonGpaCredits} non-GPA credits. Pending modules count as credits left.</p>
+  `;
+}
+
+function initPlanner() {
+  let saved = {};
+  try {
+    saved = JSON.parse(localStorage.getItem(plannerStorageKey)) || {};
+  } catch {
+    // Fall back to the defaults.
+  }
+
+  const targetInput = document.querySelector("#targetGpa");
+  const creditsInput = document.querySelector("#degreeCredits");
+  targetInput.value = saved.target ?? plannerDefaults.target;
+  creditsInput.value = saved.degreeCredits ?? plannerDefaults.degreeCredits;
+
+  for (const input of [targetInput, creditsInput]) {
+    input.addEventListener("input", () => {
+      renderPlanner();
+      if (!targetInput.value || !creditsInput.value) return;
+      localStorage.setItem(plannerStorageKey, JSON.stringify({
+        target: targetInput.valueAsNumber,
+        degreeCredits: creditsInput.valueAsNumber
+      }));
+    });
+  }
 }
 
 function renderGradeRules() {
@@ -232,6 +332,7 @@ function render() {
   const cgpa = calculateCgpa();
   document.querySelector("#cgpa").textContent = formatNumber(cgpa.cgpa);
   document.querySelector("#totalCredits").textContent = cgpa.credits.toFixed(1);
+  renderPlanner();
 }
 
 function bindEvents() {
@@ -270,6 +371,7 @@ async function init() {
   applyStudentState(saved);
 
   renderGradeRules();
+  initPlanner();
   render();
   bindEvents();
 }

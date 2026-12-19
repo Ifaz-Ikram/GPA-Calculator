@@ -44,6 +44,21 @@
       <span id="saveStatus" role="status"></span>
     </section>
 
+    <section class="planner" aria-label="Target GPA planner">
+      <h2>Target GPA Planner</h2>
+      <div class="planner-inputs">
+        <label>
+          Target CGPA
+          <input id="targetGpa" type="number" min="0" max="4" step="0.01">
+        </label>
+        <label>
+          Total Degree Credits
+          <input id="degreeCredits" type="number" min="1" step="0.5">
+        </label>
+      </div>
+      <div id="plannerResult" aria-live="polite"></div>
+    </section>
+
     <section id="semesters" class="semesters" aria-label="Semester grade tables"></section>
 
     <section class="rules" aria-label="Grade point system">

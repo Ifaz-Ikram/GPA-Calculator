@@ -89,6 +89,12 @@ That file is ignored by Git. The app loads it automatically when running locally
 Browser-saved values take priority over `student.local.json`. Use `Reset Saved Grades`
 in the app if you want to reload directly from the file.
 
+## Target GPA planner
+
+Enter a target CGPA and your total degree credits (including non-GPA credits) to see
+the average you need over the remaining credits. It updates as you change grades, and
+the two inputs are remembered in your browser.
+
 ## Run locally
 
 ```bash

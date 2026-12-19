@@ -91,6 +91,7 @@ h2 {
 
 .student-panel,
 .toolbar,
+.planner,
 .rules {
   background: var(--panel);
   border: 1px solid var(--line);
@@ -150,6 +151,41 @@ button:first-child {
 #saveStatus {
   color: var(--muted);
   min-height: 20px;
+}
+
+.planner-inputs,
+.planner-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.planner-stats div {
+  border: 1px solid var(--line);
+  padding: 10px;
+}
+
+.planner-stats span {
+  display: block;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.planner-stats strong {
+  font-size: 24px;
+}
+
+.planner p,
+.planner ul {
+  margin: 0 0 8px;
+}
+
+.planner .planner-note {
+  margin-bottom: 0;
+  color: var(--muted);
 }
 
 .semesters {
