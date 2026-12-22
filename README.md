@@ -29,9 +29,10 @@ To update, download the ZIP again, replace the old folder and reload the extensi
 
 1. Log in to LearnOrg and open
    [View My Results](https://lms.uom.lk/mis_exam/reports/view_my_results.php).
-   The calculator appears above your results table.
-2. Enter your **Target CGPA** and **Total degree credits** to see the average you need.
-3. Open **Try different grades** to see how other grades would change your CGPA. Your
+   The calculator stays on the right of the window as you scroll. Close it to shrink it to a
+   small CGPA button, and click that to bring it back.
+2. Enter your **Target CGPA** and **Degree credits** (including non-GPA) to see the average you need.
+3. Open **Try grades** to see how other grades would change your CGPA. Your
    official results are never changed.
 4. Open **Grade points** to check or edit the points used for each grade. LearnOrg does not
    list them, so the extension starts with default values and warns you if they do not match

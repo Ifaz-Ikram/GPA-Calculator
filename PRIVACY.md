@@ -1,6 +1,6 @@
 # UOM CGPA Calculator privacy policy
 
-Last updated: 19 December 2026
+Last updated: 22 December 2026
 
 UOM CGPA Calculator is an unofficial browser extension. It is not made or endorsed by the
 University of Moratuwa.
@@ -12,6 +12,7 @@ calculate and show your CGPA on that page. It does not read your password.
 **What it stores.** These are saved in your browser's extension storage on your own device:
 
 - your target CGPA, degree credits, grade points and provisional-grade setting
+- whether you left the calculator open or minimised
 - any what-if grades you choose, with the module, semester and official grade they replace,
   labelled with your registration number
 
